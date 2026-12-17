@@ -76,4 +76,16 @@ Use the calling app's guarded atomic replacement after the exact history bytes
 have been published and verified. The CLI reads the maintained source and emits
 the candidate bytes for review without editing the source file.
 
-Install the CLI with go install github.com/marcuoli/go-changelog/cmd/go-changelog@v0.1.0. The examples and test fixtures use synthetic release data.
+## Install the CLI
+
+With Go 1.27.5 or later, install a specific module version:
+
+```sh
+go install github.com/marcuoli/go-changelog/cmd/go-changelog@v0.1.1
+```
+
+Omit the version in source imports. Use the plain version tag in Go commands.
+Release pages use a longer tag of the form
+`vMAJOR.MINOR.PATCH+YYYYMMDD.PR`. Both tags identify the same release commit.
+
+The examples and test fixtures use synthetic release data.
